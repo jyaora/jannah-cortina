@@ -1,0 +1,516 @@
+
+/* FONTS */
+
+@import url('https://fonts.googleapis.com/css2?family=Jersey+15&family=Reenie+Beanie&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+
+
+/* MAIN PAGE STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #E2D1AC;
+    color: #3B302E;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    font-family: 'Jersey 15';
+    color: #3B302E;
+    font-size: 45px;
+}
+
+h2 {
+    font-family: 'Reenie Beanie';
+    color: #3B302E;
+    font-size: 35px;
+}
+
+p {
+    font-family: 'Winky Rough';
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* HEADER ON ALL PAGES */
+
+header {
+    background-color: #4b4539;
+    display: grid;
+    grid-template-columns: 30% 70%;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.logo img {
+    width: 150px;
+}
+
+nav {
+    display: grid;
+    grid-template-columns: 33.33% 33.33% 33.33%;
+    align-items: center;
+    text-align: center;
+}
+
+nav a {
+    color: #E2D1AC;
+    font-family: 'Jersey 15';
+    font-size: 22px;
+}
+
+nav a:hover {
+    color: #ca3333;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #d1842d;
+    color: #E2D1AC;
+    display: grid;
+    grid-template-columns: 66% 34%;
+    align-items: center;
+    padding: 20px 40px;
+    margin-top: 40px;
+}
+
+footer p {
+    font-size: 13px;
+}
+
+.socials {
+    display: grid;
+    grid-template-columns: 25% 25% 25% 25%;
+    align-items: center;
+}
+
+.socials img {
+    height: 25px;
+}
+
+.socials img:hover {
+    height: 30px;
+}
+
+
+/* HOMEPAGE - ALBUM.HTML */
+
+/* BANNER & NOW PLAYING */
+
+.bannersection {
+    display: grid;
+    grid-template-columns: 100%;
+    grid-template-rows: auto auto;
+}
+
+.banner {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.banner img {
+    width: 100%;
+    display: block;
+}
+
+
+/* NOW PLAYING */
+
+.nowplaying {
+    background-color: #D34848;
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    padding: 3px 15px;
+    grid-column: 1;
+    grid-row: 2;
+    z-index: 1;
+}
+
+.nowplaying p {
+    font-family: 'Jersey 15';
+    font-size: 22px;
+    margin: 0;
+}
+
+.nowplaying img {
+    width: 200px;
+    height: 50px;
+    object-fit: contain;
+}
+
+
+/* BAND MEMBERS GIF */
+
+.bannersection .members {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    align-self: end;
+    width: 390px;
+    margin-left: 50px;
+    margin-bottom: -90px;
+    transform: rotate(-6deg);
+    z-index: 2;
+}
+
+.bannersection .members img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+/* HOMEPAGE HEADING */
+
+.heading {
+    text-align: center;
+    padding: 15px;
+}
+
+.heading h1 {
+    margin-bottom: 0;
+}
+
+.heading h2 {
+    margin-top: 5px;
+}
+
+
+/* HOMEPAGE */
+
+.homepage {
+    display: grid;
+    grid-template-columns: 30% 65%;
+    column-gap: 5%;
+    padding: 15px;
+    align-items: start;
+}
+
+
+/* HOMEPAGE | LEFT SDIE */
+
+.homepage .leftside {
+    display: grid;
+    grid-template-columns: 100%;
+    grid-template-rows: auto;
+    gap: 20px;
+    align-content: start;
+    width: 100%;
+    min-width: 0;
+}
+
+
+.homepage .albumfeature {
+    width: 100%;
+    background-color: #F0E5CE;
+    padding: 10px 12px 20px 12px;
+    border: 2px solid #3B302E;
+    box-shadow: 5px 5px 0px #3B302E;
+    text-align: center;
+}
+
+.homepage .albumfeature img {
+    width: 100%;
+    display: block;
+}
+
+.homepage .albumfeature .playbutton {
+    width: 340px;
+    margin: 15px auto 0 auto;
+}
+
+
+/* HOMEPAGE | RIGHT SIDE */
+
+.homepage .rightside {
+    width: 100%;
+    min-width: 0;
+    display: grid;
+    grid-template-columns: 100%;
+    align-content: start;
+}
+
+
+/* HOMEPAGE | BAND INFORMATION */
+
+.homepage .information {
+    width: 100%;
+    background-color: #F0E5CE;
+    border: 3px solid #3B302E;
+    padding: 25px;
+}
+
+.homepage .information h2 {
+    font-size: 42px;
+    margin-top: 0;
+}
+
+.homepage .information p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+
+/* ALBUM PAGE - INDEX.HTML */
+
+
+/* ALBUM HEADING */
+
+.albumheading {
+    text-align: center;
+    padding: 20px;
+}
+
+.albumheading h1 {
+    margin-bottom: 5px;
+}
+
+.albumheading h2 {
+    margin-top: 18px;
+}
+
+
+/* ALBUM PAGE MAIN */
+
+.maininfo {
+    display: grid;
+    grid-template-columns: 35% 60%;
+    column-gap: 5%;
+    padding: 30px;
+    align-items: start;
+}
+
+
+/* ALBUM PAGE | LEFT SIDE  */
+
+.maininfo .leftside {
+    display: grid;
+    grid-template-columns: 100%;
+    gap: 20px;
+    align-content: start;
+}
+
+
+.maininfo .albumcover {
+    background-color: #F0E5CE;
+    padding: 12px 12px 20px 12px;
+    border: 2px solid #3B302E;
+    box-shadow: 5px 5px 0px #3B302E;
+    text-align: center;
+}
+
+.maininfo .albumcover img {
+    width: 100%;
+    display: block;
+}
+
+.maininfo .albumcover .playbutton {
+    width: 110px;
+    margin: 15px auto 0 auto;
+}
+
+.maininfo .tracklist {
+    background-color: #F0E5CE;
+    border: 3px solid #3B302E;
+    padding: 20px;
+}
+
+.maininfo .tracklist ul {
+    padding-left: 25px;
+}
+
+.maininfo .tracklist li {
+    font-family: 'Winky Rough';
+    font-size: 16px;
+    padding: 5px;
+}
+
+.maininfo .tracklist a {
+    color: #3B302E;
+    text-decoration: none;
+}
+
+.maininfo .tracklist a:hover {
+    color: #D34848;
+}
+
+
+/* ALBUM PAGE | RIGHT SIDE */
+
+.maininfo .rightside {
+    display: grid;
+    grid-template-columns: 100%;
+    gap: 20px;
+    align-content: start;
+}
+
+
+.maininfo .albuminfo {
+    background-color: #F0E5CE;
+    padding: 25px;
+    border: 3px solid #3B302E;
+}
+
+.maininfo .albuminfo h2 {
+    margin-top: 0;
+}
+
+.maininfo .albuminfo p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+/* LYRIC VIDEO (NEED TO PUT IT IN HERE) */
+
+.maininfo .lyric {
+    background-color: #F0E5CE;
+    padding: 20px;
+    border: 3px solid #3B302E;
+    box-shadow: 4px 4px 0px #3B302E;
+    min-height: 350px;
+}
+
+.maininfo .lyric h2 {
+    margin-top: 0;
+    text-align: center;
+}
+
+.lyric embed{
+    align-content: center;
+}
+
+/* MEMBERS FEATURE | BAND NOTE */
+
+.maininfo .bandnotes {
+    background-color: #f3edcb;
+    padding: 20px;
+    border: 3px solid #3B302E;
+    box-shadow: 4px 4px 0px #3B302E;
+}
+
+.maininfo .bandnotes h2 {
+    margin-top: 0;
+}
+
+
+/* SHOP PAGE - merchandise.html */
+
+.shop {
+    display: grid;
+    grid-template-columns: 64% 32%;
+    gap: 4%;
+    padding: 30px 40px;
+    align-items: start;
+}
+
+
+.items {
+    display: grid;
+    grid-template-columns: 46% 46%;
+    gap: 25px 4%;
+}
+
+.item {
+    background-color: #FFFFFF;
+    border: 3px solid #3B302E;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 4px 4px 0px #3B302E;
+}
+
+.item img {
+    width: 100%;
+    max-width: 250px;
+}
+
+.item h2 {
+    font-family: 'Jersey 15';
+    font-size: 23px;
+}
+
+.item p {
+    font-weight: bold;
+    color: #D34848;
+}
+
+.item:hover {
+    transform: scale(1.05);
+    z-index: 2;
+}
+
+
+/* SHOP PAGE | ORDER FORM */
+
+.orderform {
+    background-color: #F0E5CE;
+    border: 3px solid #3B302E;
+    padding: 25px;
+}
+
+.orderform h1 {
+    text-align: center;
+}
+
+form fieldset {
+    border: 2px solid #3B302E;
+    margin-bottom: 20px;
+    padding: 15px;
+}
+
+form legend {
+    font-family: 'Jersey 15';
+    font-size: 22px;
+}
+
+form p {
+    margin-bottom: 15px;
+}
+
+form label {
+    font-family: 'Winky Rough';
+}
+
+form input,
+form select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-top: 5px;
+    border: 2px solid #3B302E;
+    background-color: #FFFFFF;
+    font-family: 'Winky Rough';
+    font-size: 15px;
+}
+
+form input[type="radio"],
+form input[type="checkbox"] {
+    width: auto;
+    margin-right: 8px;
+}
+
+form button {
+    background-color: #D34848;
+    color: #FFFFFF;
+    border: 2px solid #3B302E;
+    padding: 12px 25px;
+    font-family: 'Jersey 15';
+    font-size: 23px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #3B302E;
+    color: #E2D1AC;
+}

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>ordinary people shop</title>
+    <link href="album.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+
+<!-- HEADER & NAV | TOP OF ALL THE PAGES -->
+<header>
+    <div class="logo">
+        <a href="index.html">
+            <img src="images/bandlogo.png" alt="ordinary people's band logo">
+        </a>
+    </div>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="album.html">ALBUM</a>
+        <a href="merchandise.html">SHOP</a>
+    </nav>
+</header>
+
+<!-- SHOP CONTENT -->
+<div class="shop">
+
+    <!-- LEFT SIDE | SHOP ITEMS -->
+    <div class="items">
+        <h1>THE ORDINARY SHOP</h1>
+
+        <div class="item">
+            <img src="images/albumsignedvinyl.png" alt="nothing like we imagined vinyl, signed version">
+            <h2>'NOTHING LIKE WE IMAGINED' VINYL (SIGNED)</h2>
+            <p>$79.99 CAD</p>
+        </div>
+
+        <div class="item">
+            <img src="images/albumvinyl.png" alt="nothing like we imagined vinyl">
+            <h2>'NOTHING LIKE WE IMAGINED' VINYL</h2>
+            <p>$69.99 CAD</p>
+        </div>
+
+        <div class="item">
+            <img src="images/albumcd.png" alt="nothing like we imagined CD">
+            <h2>'NOTHING LIKE WE IMAGINED' CD</h2>
+            <p>$24.99 CAD</p>
+        </div>
+
+        <div class="item">
+            <img src="images/albumkeychain.png" alt="ordinary people band keychain">
+            <h2>ORDINARY PEOPLE BAND KEYCHAIN</h2>
+            <p>$13.99 CAD</p>
+        </div>
+
+        <div class="item">
+            <img src="images/albumposter.png" alt="ordinary people's elsewhere tour concert poster">
+            <h2>ELSEWHERE TOUR CONCERT POSTER</h2>
+            <p>$17.99 CAD</p>
+        </div>
+    </div>
+
+    <!-- RIGHT SIDE | ORDER FORM -->
+    <div class="orderform">
+        <h1>CHECK OUT</h1>
+
+        <form method="post" action="thanks.html">
+
+            <fieldset>
+                <legend><strong>YOUR DETAILS</strong></legend>
+                <p>
+                    <label>
+                        FULL NAME:
+                        <input type="text" name="yn" required>
+                    </label>
+                </p>
+
+                <p>
+                    <label>
+                        YOUR EMAIL:
+                        <input type="email" name="email" required>
+                    </label>
+                </p>
+
+                <p>
+                    <label>
+                        YOUR ADDRESS:
+                        <input type="text" name="address" required>
+                    </label>
+                </p>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend><strong>YOUR CART</strong></legend>
+                <p>
+                    <label>
+                        WHAT ARE YOU BUYING?
+                        <select name="item" required>
+                        <option value="">SELECT AN ITEM</option>
+                        <option value="signed-vinyl">'NOTHING LIKE WE IMAGINED' VINYL (SIGNED) - $79.99 CAD</option>
+                        <option value="album-vinyl">'NOTHING LIKE WE IMAGINED' VINYL - $69.99 CAD</option>
+                        <option value="album-cd">'NOTHING LIKE WE IMAGINED' CD - $24.99 CAD</option>
+                        <option value="keychain">ORDINARY PEOPLE BAND KEYCHAIN - $13.99 CAD</option>
+                        <option value="poster">ELSEWHERE TOUR CONCERT POSTER - $17.99 CAD</option>
+                        </select>
+                    </label>
+                </p>
+
+                <p>
+                    <label>
+                        QUANTITY:
+                        <input type="number" name="quantity" min="1" max="10" required>
+                    </label>
+                </p>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend><strong>A FEW MORE QUESTIONS...</strong></legend>
+                <p>HAVE YOU LISTENED TO OUR ALBUM?</p>
+
+                <label>
+                    <input type="radio" name="listened" value="yes">
+                    YES
+                </label>
+
+                <label>
+                    <input type="radio" name="listened" value="no">
+                    NOT YET
+                </label>
+
+                <p>HOW DID YOU FIND OUT ABOUT US?</p>
+
+                <label>
+                    <input type="checkbox" name="discovery" value="spotify">
+                    SPOTIFY
+                </label><br>
+
+                <label>
+                    <input type="checkbox" name="discovery" value="socials">
+                    SOCIAL MEDIA
+                </label><br>
+
+                <label>
+                    <input type="checkbox" name="discovery" value="friend">
+                    A FRIEND
+                </label><br>
+
+                <label>
+                    <input type="checkbox" name="discovery" value="other">
+                    OTHER
+            </label>
+            </fieldset>
+        <br>
+        <button type="submit">CHECKOUT</button>
+
+        </form>
+    </div>
+</div>
+
+   <!-- FOOTER FOR ALL PAGES -->
+    <footer>
+        <p> 2026 ATLANTIC RECORDS | PRIVACY</p>
+        <div class="socials">
+            <a href="applemusic.com">
+                <img src="images/applemusic.png" alt="apple music">
+            </a>
+
+            <a href="spotify.com">
+                <img src="images/spotify.png" alt="spotify">
+            </a>
+
+            <a href="instagram.com">
+                <img src="images/instagram.png" alt="instagram">
+            </a>
+
+            <a href="tiktok.com">
+                <img src="images/tiktok.png" alt="tiktok">
+            </a>
+        </div>
+    </footer>
+
+</body>
+</html>
